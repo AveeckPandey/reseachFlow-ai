@@ -1,0 +1,30 @@
+# Web & Server
+fastapi>=0.110.0
+uvicorn>=0.28.0
+
+# AI Framework & Orchestration
+langgraph>=0.0.30
+langchain>=0.1.12
+langchain-openai>=0.1.0
+langchain-google-genai
+
+# Vector DB & Storage
+chromadb>=0.4.24
+
+# Scrapers & Search Engines
+google-search-results>=2.4.2
+trafilatura>=1.8.0
+beautifulsoup4>=4.12.3
+
+# Database & Environment
+sqlalchemy>=2.0.28
+pymysql>=1.1.0
+cryptography>=42.0.0
+python-dotenv>=1.0.1
+
+# Security & Utils
+passlib[bcrypt]>=1.7.4
+pyjwt>=2.8.0
+reportlab>=4.1.0
+websockets>=12.0
+langchain-ollama>=0.1.0

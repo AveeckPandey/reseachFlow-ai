@@ -1,0 +1,28 @@
+# Dependencies and build outputs
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/dist/
+
+# Python environments and caches
+**/.venv/
+**/.venv-*/
+**/__pycache__/
+**/*.py[cod]
+.uv-cache/
+
+# Runtime data and logs
+backend/chroma_db/
+*.sqlite3
+*.log
+.git-metadata-backups/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.vscode/
